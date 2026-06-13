@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Dir View
+Comment=dirview
+Exec=/usr/bin/dirview
+Icon=system-file-manager
+Terminal=false
+Categories=Utility;System;
